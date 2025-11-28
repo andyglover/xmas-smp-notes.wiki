@@ -1,3 +1,16 @@
+ok final clientside modlist i'm using for now -
+
+balm(dependency)+inventory essentials
+for ctrl/shift/space clicking items into and out of inventories,
+
+jade
+for mouseover tooltips for in-world blocks,
+
+and minihud + malilib (dependency)
+for light level overlay
+
+might readd mousetweaks (dragging and mousewheel behavior)
+
 - [fabric]ctov-3.4.14.jar
 - AdditionalStructures-1.20.x-(v.4.2.2-fabric).jar
 - adorabuild-structures-2.8.0-fabric-1.20.1.jar
