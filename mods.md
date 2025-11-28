@@ -74,6 +74,7 @@ mixintrace-1.1.1+1.17.jar
 modelfix-1.15-fabric.jar
 modernfix-fabric-5.25.1+mc1.20.1.jar
 modmenu-7.2.2.jar
+mods.txt
 moonlight-1.20-2.16.16-fabric.jar
 morechathistory-1.3.0.jar
 moreculling-1.20.4-0.24.0.jar
