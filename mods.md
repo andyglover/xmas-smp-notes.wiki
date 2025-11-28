@@ -1,128 +1,128 @@
-[fabric]ctov-3.4.14.jar
-AdditionalStructures-1.20.x-(v.4.2.2-fabric).jar
-adorabuild-structures-2.8.0-fabric-1.20.1.jar
-Adorn-5.0.1+1.20.1-fabric.jar
-advancementinfo-1.20-fabric0.83.0-1.4.jar
-amendments-1.20-2.2.3-fabric.jar
-animatica-0.6.1+1.20.4.jar
-Aquamirae-6.jar
-architectury-9.2.14-fabric.jar
-areas-1.20.1-6.1.jar
-Autumnal_Winterly-1.0.0.jar
-BadOptimizations-2.3.1-1.20.1.jar
-balm-fabric-1.20.1-7.3.37.jar
-BetterGrassify-1.4.4+fabric.1.20.1.jar
-bettermounthud-1.2.2.jar
-Boat-Item-View-Fabric-1.20.1-0.0.5.jar
-borderless-mining-1.1.8+1.20.1.jar
-capes-1.5.2+1.20-fabric.jar
-cardinal-components-api-5.2.3.jar
-christmas-culinary-decorations-2.0.0-fabric-1.20.1.jar
-citresewn-1.2.2+1.20.1.jar
-cloth-config-11.1.136-fabric.jar
-collective-1.20.1-8.13.jar
-comforts-fabric-6.4.0+1.20.1.jar
-continuity-3.0.0+1.20.1.jar
-cozy-1.1.1-fabric.jar
-create-fabric-6.0.8.0+build.1734-mc1.20.1.jar
-Debugify-1.20.1+2.0.jar
-dynamic-fps-3.9.5+minecraft-1.20.0-fabric.jar
-e4mc_minecraft-fabric-5.4.1.jar
-enhancedblockentities-0.9+1.20.jar
-entity_model_features_1.20.1-fabric-3.0.1.jar
-entity_texture_features_1.20.1-fabric-7.0.2.jar
-entityculling-fabric-1.9.3-mc1.20.1.jar
-fabric-api-0.92.6+1.20.1.jar
-fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar
-fabric-villagersrespawn-1.20-7.jar
-fabricskyboxes-0.7.3+mc1.20.1.jar
-fabrishot-1.10.1.jar
-farmers-delight-fabric-1.4.3.jar
-fastquit-3.0.0+1.20+.jar
-ferritecore-6.0.1-fabric.jar
-Festive_Delight_1.1_Fabric_1.20.1.jar
-friendsandfoes-fabric-mc1.20.1-3.0.9.jar
-fsb-interop-1.3.6+mc1.20.1-build.50.jar
-geckolib-fabric-1.20.1-4.8.2.jar
-handcrafted-fabric-1.20.1-3.0.6.jar
-head_in_the_clouds-1.1.0.jar
-HibernalHerbs-fabric-1.20.1-1.3.jar
-hideexperimentalwarning-1.20.1-1.2.jar
-ImmediatelyFast-Fabric-1.5.2+1.20.4.jar
-indium-1.0.36+mc1.20.1.jar
-iris-1.7.6+mc1.20.1.jar
-Kiwi-1.20.1-Fabric-11.8.29.jar
-lambdynamiclights-4.4.0+1.20.1.jar
-language-reload-1.7.5+1.20.1.jar
-lithium-fabric-mc1.20.1-0.11.3.jar
-lithostitched-fabric-1.20.1-1.4.11.jar
-main-menu-credits-1.1.2.jar
-mcw-bridges-3.1.0-mc1.20.1fabric.jar
-mcw-doors-1.1.2-mc1.20.1fabric.jar
-mcw-fences-1.2.0-1.20.1fabric.jar
-mcw-furniture-3.4.1-mc1.20.1fabric.jar
-mcw-lights-1.1.2-mc1.20.1fabric.jar
-mcw-mcwholidays-1.1.1-mc1.20.1fabric.jar
-mcw-mcwpaths-1.1.1-mc1.20.1fabric.jar
-mcw-mcwwindows-2.4.1-mc1.20.1fabric.jar
-mcw-paintings-1.0.5-1.20.1fabric.jar
-mcw-roofs-2.3.2-mc1.20.1fabric.jar
-mcw-stairs-1.0.1-1.20.1fabric.jar
-mcw-trapdoors-1.1.5-mc1.20.1fabric.jar
-memoryleakfix-fabric-1.17+-1.1.5.jar
-mixintrace-1.1.1+1.17.jar
-modelfix-1.15-fabric.jar
-modernfix-fabric-5.25.1+mc1.20.1.jar
-modmenu-7.2.2.jar
-mods.txt
-moonlight-1.20-2.16.16-fabric.jar
-morechathistory-1.3.0.jar
-moreculling-1.20.4-0.24.0.jar
-naturalist-5.0pre3+fabric-1.20.1.jar
-nightlights-fabric-1.20.1-1.1.jar
-NoChatReports-FABRIC-1.20.1-v2.2.2.jar
-Obscure-API-16.jar
-optigui-2.3.0-beta.9+1.20.jar
-Patchouli-1.20.1-84.1-FABRIC.jar
-Paxi-1.20-Fabric-4.0.jar
-PhilipsRuins1.20.1-5.7-Fabric.jar
-PresenceFootsteps-1.10.1+1.20.1.jar
-primalwinter-fabric-1.20-5.0.0.jar
-puddings-n-pastries-0.2a.jar
-puzzle-1.5.2+1.20.jar
-RainbowChristmas-1.0.2+1.20.1.jar
-rare-ice-0.6.0.jar
-reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar
-resourcefullib-fabric-1.20.1-2.1.29.jar
-RoughlyEnoughItems-12.1.785-fabric.jar
-rrls-4.0.6.1+mc1.20.1-fabric.jar
-snow-pig-3.0.1.jar
-snowballsfreezemobs-1.20.1-3.8.jar
-SnowRealMagic-1.20.1-Fabric-10.6.4.jar
-snowyspirit-1.20-3.0.10-fabric.jar
-snuffles-1.0.0+1.20.jar
-sodium-extra-0.5.9+mc1.20.1.jar
-sodium-fabric-0.5.13+mc1.20.1.jar
-Soft-Weather-1.0-1.20.zip
-spawn-animations-compats-12.0.jar
-spawnanimations-v1.11.2-mc1.17-1.21.10-mod.jar
-sprucewillisthexmastree-fabric-1.20.1-6.0.1.jar
-Steam_Rails-1.6.14-beta+fabric-mc1.20.1.jar
-stepup-1.20-fabric0.83.0-1.3.jar
-Structory_1.20.x_v1.3.5.jar
-supplementaries-1.20-3.1.41-fabric.jar
-tectonic-3.0.17-fabric-1.20.1.jar
-Terralith_1.20.x_v2.5.4.jar
-travelersbackpack-fabric-1.20.1-9.1.43.jar
-trinkets-3.7.2.jar
-villagernames-1.20.1-8.2.jar
-villagespawnpoint-1.20.1-4.6.jar
-waystones-fabric-1.20.1-14.1.17.jar
-winterly-0.9.3+1.20.jar
-WinterOverhaul-Fabric-3.0.2+1.20.1.jar
-Xaeros_Minimap_25.2.10_Fabric_1.20.jar
-XaerosWorldMap_1.39.12_Fabric_1.20.jar
-yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar
-yosbr-0.1.2.jar
-YungsApi-1.20-Fabric-4.0.6.jar
-Zoomify-2.14.6+1.20.1.jar
+- [fabric]ctov-3.4.14.jar
+- AdditionalStructures-1.20.x-(v.4.2.2-fabric).jar
+- adorabuild-structures-2.8.0-fabric-1.20.1.jar
+- Adorn-5.0.1+1.20.1-fabric.jar
+- advancementinfo-1.20-fabric0.83.0-1.4.jar
+- amendments-1.20-2.2.3-fabric.jar
+- animatica-0.6.1+1.20.4.jar
+- Aquamirae-6.jar
+- architectury-9.2.14-fabric.jar
+- areas-1.20.1-6.1.jar
+- Autumnal_Winterly-1.0.0.jar
+- BadOptimizations-2.3.1-1.20.1.jar
+- balm-fabric-1.20.1-7.3.37.jar
+- BetterGrassify-1.4.4+fabric.1.20.1.jar
+- bettermounthud-1.2.2.jar
+- Boat-Item-View-Fabric-1.20.1-0.0.5.jar
+- borderless-mining-1.1.8+1.20.1.jar
+- capes-1.5.2+1.20-fabric.jar
+- cardinal-components-api-5.2.3.jar
+- christmas-culinary-decorations-2.0.0-fabric-1.20.1.jar
+- citresewn-1.2.2+1.20.1.jar
+- cloth-config-11.1.136-fabric.jar
+- collective-1.20.1-8.13.jar
+- comforts-fabric-6.4.0+1.20.1.jar
+- continuity-3.0.0+1.20.1.jar
+- cozy-1.1.1-fabric.jar
+- create-fabric-6.0.8.0+build.1734-mc1.20.1.jar
+- Debugify-1.20.1+2.0.jar
+- dynamic-fps-3.9.5+minecraft-1.20.0-fabric.jar
+- e4mc_minecraft-fabric-5.4.1.jar
+- enhancedblockentities-0.9+1.20.jar
+- entity_model_features_1.20.1-fabric-3.0.1.jar
+- entity_texture_features_1.20.1-fabric-7.0.2.jar
+- entityculling-fabric-1.9.3-mc1.20.1.jar
+- fabric-api-0.92.6+1.20.1.jar
+- fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar
+- fabric-villagersrespawn-1.20-7.jar
+- fabricskyboxes-0.7.3+mc1.20.1.jar
+- fabrishot-1.10.1.jar
+- farmers-delight-fabric-1.4.3.jar
+- fastquit-3.0.0+1.20+.jar
+- ferritecore-6.0.1-fabric.jar
+- Festive_Delight_1.1_Fabric_1.20.1.jar
+- friendsandfoes-fabric-mc1.20.1-3.0.9.jar
+- fsb-interop-1.3.6+mc1.20.1-build.50.jar
+- geckolib-fabric-1.20.1-4.8.2.jar
+- handcrafted-fabric-1.20.1-3.0.6.jar
+- head_in_the_clouds-1.1.0.jar
+- HibernalHerbs-fabric-1.20.1-1.3.jar
+- hideexperimentalwarning-1.20.1-1.2.jar
+- ImmediatelyFast-Fabric-1.5.2+1.20.4.jar
+- indium-1.0.36+mc1.20.1.jar
+- iris-1.7.6+mc1.20.1.jar
+- Kiwi-1.20.1-Fabric-11.8.29.jar
+- lambdynamiclights-4.4.0+1.20.1.jar
+- language-reload-1.7.5+1.20.1.jar
+- lithium-fabric-mc1.20.1-0.11.3.jar
+- lithostitched-fabric-1.20.1-1.4.11.jar
+- main-menu-credits-1.1.2.jar
+- mcw-bridges-3.1.0-mc1.20.1fabric.jar
+- mcw-doors-1.1.2-mc1.20.1fabric.jar
+- mcw-fences-1.2.0-1.20.1fabric.jar
+- mcw-furniture-3.4.1-mc1.20.1fabric.jar
+- mcw-lights-1.1.2-mc1.20.1fabric.jar
+- mcw-mcwholidays-1.1.1-mc1.20.1fabric.jar
+- mcw-mcwpaths-1.1.1-mc1.20.1fabric.jar
+- mcw-mcwwindows-2.4.1-mc1.20.1fabric.jar
+- mcw-paintings-1.0.5-1.20.1fabric.jar
+- mcw-roofs-2.3.2-mc1.20.1fabric.jar
+- mcw-stairs-1.0.1-1.20.1fabric.jar
+- mcw-trapdoors-1.1.5-mc1.20.1fabric.jar
+- memoryleakfix-fabric-1.17+-1.1.5.jar
+- mixintrace-1.1.1+1.17.jar
+- modelfix-1.15-fabric.jar
+- modernfix-fabric-5.25.1+mc1.20.1.jar
+- modmenu-7.2.2.jar
+- mods.txt
+- moonlight-1.20-2.16.16-fabric.jar
+- morechathistory-1.3.0.jar
+- moreculling-1.20.4-0.24.0.jar
+- naturalist-5.0pre3+fabric-1.20.1.jar
+- nightlights-fabric-1.20.1-1.1.jar
+- NoChatReports-FABRIC-1.20.1-v2.2.2.jar
+- Obscure-API-16.jar
+- optigui-2.3.0-beta.9+1.20.jar
+- Patchouli-1.20.1-84.1-FABRIC.jar
+- Paxi-1.20-Fabric-4.0.jar
+- PhilipsRuins1.20.1-5.7-Fabric.jar
+- PresenceFootsteps-1.10.1+1.20.1.jar
+- primalwinter-fabric-1.20-5.0.0.jar
+- puddings-n-pastries-0.2a.jar
+- puzzle-1.5.2+1.20.jar
+- RainbowChristmas-1.0.2+1.20.1.jar
+- rare-ice-0.6.0.jar
+- reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar
+- resourcefullib-fabric-1.20.1-2.1.29.jar
+- RoughlyEnoughItems-12.1.785-fabric.jar
+- rrls-4.0.6.1+mc1.20.1-fabric.jar
+- snow-pig-3.0.1.jar
+- snowballsfreezemobs-1.20.1-3.8.jar
+- SnowRealMagic-1.20.1-Fabric-10.6.4.jar
+- snowyspirit-1.20-3.0.10-fabric.jar
+- snuffles-1.0.0+1.20.jar
+- sodium-extra-0.5.9+mc1.20.1.jar
+- sodium-fabric-0.5.13+mc1.20.1.jar
+- Soft-Weather-1.0-1.20.zip
+- spawn-animations-compats-12.0.jar
+- spawnanimations-v1.11.2-mc1.17-1.21.10-mod.jar
+- sprucewillisthexmastree-fabric-1.20.1-6.0.1.jar
+- Steam_Rails-1.6.14-beta+fabric-mc1.20.1.jar
+- stepup-1.20-fabric0.83.0-1.3.jar
+- Structory_1.20.x_v1.3.5.jar
+- supplementaries-1.20-3.1.41-fabric.jar
+- tectonic-3.0.17-fabric-1.20.1.jar
+- Terralith_1.20.x_v2.5.4.jar
+- travelersbackpack-fabric-1.20.1-9.1.43.jar
+- trinkets-3.7.2.jar
+- villagernames-1.20.1-8.2.jar
+- villagespawnpoint-1.20.1-4.6.jar
+- waystones-fabric-1.20.1-14.1.17.jar
+- winterly-0.9.3+1.20.jar
+- WinterOverhaul-Fabric-3.0.2+1.20.1.jar
+- Xaeros_Minimap_25.2.10_Fabric_1.20.jar
+- XaerosWorldMap_1.39.12_Fabric_1.20.jar
+- yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar
+- yosbr-0.1.2.jar
+- YungsApi-1.20-Fabric-4.0.6.jar
+- Zoomify-2.14.6+1.20.1.jar
