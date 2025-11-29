@@ -1,1 +1,3 @@
 ore distribution goes here
+
+coal stripmine = y=50
