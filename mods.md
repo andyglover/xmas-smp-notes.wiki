@@ -7,7 +7,7 @@ jade
 for mouseover tooltips for in-world blocks,
 
 and minihud + malilib (dependency)
-for light level overlay (see tutorial: [[mods - minihud - light level overlay]]
+for light level overlay (see tutorial: [[mods ‐ minihud ‐ light level overlay]]
 
 might readd mousetweaks (dragging and mousewheel behavior)
 
