@@ -1,1 +1,1 @@
-![alt](url)
+![how to enable light level overlay](minihud-overlay-instructions.jpg)
